@@ -143,8 +143,8 @@ class Item:
         result += f'{self.vitality_mod}' + separator
         result += f'{self.hit_bonus}' + separator
         result += f'{self.crit_bonus}' + separator
-        result += f'{self.element_power}' + separator
-        result += f'{self.element_defense}' + separator
+        result += f'"{self.element_power}"' + separator # elemet_power and element_defense are dictionaries
+        result += f'"{self.element_defense}"' + separator
         result += f'{self.mechanic_id}'
         return result
 
